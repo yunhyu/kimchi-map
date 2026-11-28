@@ -1,0 +1,26 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: kimchi-frontend
+  namespace: kimchi-map
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: kimchi-frontend
+  template:
+    metadata:
+      labels:
+        app: kimchi-frontend
+    spec:
+      containers:
+        - name: frontend
+          image: yunhyu/kimchi-frontend:0.1
+          ports:
+            - containerPort: 80
+          readinessProbe:
+            httpGet:
+              path: /
+              port: 80
+            initialDelaySeconds: 3
+            periodSeconds: 10
