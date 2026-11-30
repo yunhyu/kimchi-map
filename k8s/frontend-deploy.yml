@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: yunhyu/kimchi-frontend:ddced5f
+          image: yunhyu/kimchi-frontend:ce7f773
           ports:
             - containerPort: 80
           readinessProbe:
