@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: yunhyu/kimchi-backend:2f03e94
+          image: yunhyu/kimchi-backend:dcfc498
           ports:
             - containerPort: 8001
           env:
